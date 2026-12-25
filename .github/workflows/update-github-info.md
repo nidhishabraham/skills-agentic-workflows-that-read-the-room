@@ -8,6 +8,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     allowed-files:
@@ -35,11 +36,13 @@ Use the web-fetch tool to retrieve:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Review the fetched content for recent, practical GitHub news that would help
 developers learn GitHub faster. Select only information that is supported by
 the fetched pages, and cite the GitHub Blog or GitHub Changelog source for every
-new item.
+new item. Also consider workflows from Awesome Copilot and cite that source when
+you add an item based on it.
 
 Update `site/content/github-info.md` with concise, useful additions or revisions.
 Do not remove existing themes unless the fetched evidence clearly makes them
@@ -48,5 +51,6 @@ obsolete. Keep the change focused on the requested file.
 Use the configured `create-pull-request` safe output to open a pull request for
 Mona to review. The pull request title should summarize the update, and the body
 should explain what changed and link to the fetched GitHub Blog and Changelog
-sources. If the fetched information does not justify a meaningful update, call
-`noop` with a brief reason instead of opening a pull request.
+sources and the Awesome Copilot workflows page. If the fetched information does
+not justify a meaningful update, call `noop` with a brief reason instead of
+opening a pull request.
